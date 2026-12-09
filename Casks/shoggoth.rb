@@ -1,9 +1,9 @@
 cask "shoggoth" do
   arch arm: "mac", intel: "mac-intel"
 
-  version "0.12.2"
-  sha256 arm:   "fd122b534555681832f598fd6112231db87c3b6698b074780e87f0d66d5eacf9",
-         intel: "ea1b4a22c6ffe213508a9fc5bd26bdfd83242c34e875f5d3bd4aa9be59a867c8"
+  version "0.12.3"
+  sha256 arm:   "398701ce989c623c57b9e3ae83f1cf100823f7a8a412ebbb05c6345ee65d3e2a",
+         intel: "c23bc48774e76c7dab8f42e7041d2b77c45293326253ff2699757c43a705630e"
 
   url "https://github.com/tokeeto/shoggoth/releases/download/v#{version}/Shoggoth-#{arch}.zip"
   name "Shoggoth"
